@@ -1,0 +1,39 @@
+############################
+# Python / cache
+############################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.numba_cache/
+.ipynb_checkpoints/
+
+############################
+# IDE / OS
+############################
+.idea/
+.DS_Store
+
+############################
+# Data (DO NOT UPLOAD)
+############################
+Resting_H5_cleaned/
+PSD_results_10s/
+epoch_level_psd_10s.csv
+epoch_level_fc_dwpli_10s.csv
+
+############################
+# ML outputs (reproducible, large)
+############################
+ML_results/
+ML_results_dependent/
+ML_results_paper_style_subj_indep/
+ML_results_paperstyle_subj_indep_weighted_6pairs/
+ML_results_paperstyle_subj_indep_with_prauc_6pairs/
+
+############################
+# Logs
+############################
+*.log
+
+.gitignore_global
